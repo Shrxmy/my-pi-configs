@@ -1,6 +1,6 @@
 # Setup
 
-Skills and the shared `AGENTS.md` come from [claude-code-setup](https://github.com/Shrxmy/claude-code-setup), the main repo for everything all agents share. Install it first (`node install.mjs`). It puts the skills in `~/.agents/skills`, links `~/.pi/agent/skills` to them, and installs `~/.pi/agent/AGENTS.md`.
+Skills and the shared `AGENTS.md` come from [herd-of-nerds](https://github.com/Shrxmy/herd-of-nerds), the main repo for everything all agents share. Install it first (`node install.mjs`). It puts the skills in `~/.agents/skills`, links `~/.pi/agent/skills` to them, and installs `~/.pi/agent/AGENTS.md`.
 
 Then clone this repository as the maintained pi setup, install dependencies, and copy the pi-only resources:
 
