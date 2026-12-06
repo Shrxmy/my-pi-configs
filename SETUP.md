@@ -1,29 +1,22 @@
 # Setup
 
-Clone this repository as the maintained pi setup, install dependencies, and copy the global resources:
+Skills and the shared `AGENTS.md` come from [claude-code-setup](https://github.com/Shrxmy/claude-code-setup), the main repo for everything all agents share. Install it first (`node install.mjs`). It puts the skills in `~/.agents/skills`, links `~/.pi/agent/skills` to them, and installs `~/.pi/agent/AGENTS.md`.
+
+Then clone this repository as the maintained pi setup, install dependencies, and copy the pi-only resources:
 
 ```sh
 git clone https://github.com/Shrxmy/my-pi-configs.git ~/.pi/agent/my-pi-setup
 cd ~/.pi/agent/my-pi-setup
 npm install
 
-mkdir -p ~/.pi/agent/skills ~/.pi/agent/themes ~/.pi/agent/prompts
-for skill in skills/*; do
-  name=$(basename "$skill")
-  if [ -f "$HOME/.agents/skills/$name/SKILL.md" ]; then
-    printf 'Skipping %s; Pi auto-discovers it from ~/.agents/skills.\n' "$name"
-    continue
-  fi
-  cp -R "$skill" ~/.pi/agent/skills/
-done
+mkdir -p ~/.pi/agent/themes ~/.pi/agent/prompts
 cp -R themes/. ~/.pi/agent/themes/
 cp -R prompts/. ~/.pi/agent/prompts/
-cp config/AGENTS.md ~/.pi/agent/AGENTS.md
 cp config/keybindings.json ~/.pi/agent/keybindings.json
 cp settings.example.json ~/.pi/agent/settings.json
 ```
 
-The settings load extensions and themes from `~/.pi/agent/my-pi-setup` while global skills and prompt templates remain in `~/.pi/agent/skills` and `~/.pi/agent/prompts`.
+The settings load extensions and themes from `~/.pi/agent/my-pi-setup` while skills come from `~/.pi/agent/skills` (linked to `~/.agents/skills`) and prompt templates from `~/.pi/agent/prompts`.
 
 ## Firecrawl
 
