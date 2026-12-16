@@ -25,8 +25,7 @@
   "packages": [
     "npm:pi-antigravity",
     "npm:pi-browser-use",
-    "npm:@dietrichgebert/ponytail",
-    "git:github.com/obra/superpowers"
+    "npm:@dietrichgebert/ponytail"
   ],
   "enableInstallTelemetry": false,
   "tuiMode": "regular"
