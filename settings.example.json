@@ -1,7 +1,7 @@
 {
-  "lastChangelogVersion": "0.86.1",
+  "lastChangelogVersion": "1.7.0",
   "defaultProvider": "openai-codex",
-  "defaultModel": "gpt-5.6-sol",
+  "defaultModel": "gpt-6-astra",
   "defaultThinkingLevel": "high",
   "theme": "retro-clean",
   "enableSkillCommands": true,
@@ -22,7 +22,12 @@
     "~/.pi/agent/my-pi-setup/extensions/ui-customization",
     "~/.pi/agent/my-pi-setup/extensions/workflows"
   ],
-  "packages": ["npm:pi-antigravity"],
+  "packages": [
+    "npm:pi-antigravity",
+    "npm:pi-browser-use",
+    "npm:@dietrichgebert/ponytail",
+    "git:github.com/obra/superpowers"
+  ],
   "enableInstallTelemetry": false,
   "tuiMode": "regular"
 }

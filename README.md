@@ -10,7 +10,7 @@ This setup is fairly opinionated, it:
 - adds workflows to pi
 - adds an ask user tool, which lets the model ask multiple choice questions
 - adds first-class `fd` (file discovery) and `rg` (content search) tools
-- uses the shared skill library and `AGENTS.md` from [herd-of-nerds](https://github.com/Shrxmy/herd-of-nerds) (frontend, backend, ML/data, research, docs, security, humanizer, `/summon` and more), so every agent sees the same skills
+- uses the lean shared skill library and `AGENTS.md` from [herd-of-nerds](https://github.com/Shrxmy/herd-of-nerds) (`/nerd-mode`, `/handoff`, `/correct`, `/sharpen`, `/summon`, `/moogle-review`, `vibe-security`, `unslop`, `humanizer`, `reverse-engineer-anything`), so every agent sees the same skills
 - adds `/design-fixer` and `/design-review` prompts for restrained, consistent interface work
 
 ![Paulo’s Pi setup interface](assets/pi-setup.png)
